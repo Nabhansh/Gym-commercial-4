@@ -1,0 +1,7 @@
+{
+  "name": "Dynamic Gym Store",
+  "description": "Premium fitness equipment and supplements store with phone number authentication.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
